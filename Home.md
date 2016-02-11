@@ -1,6 +1,7 @@
 Welcome to the angularjs-doc wiki!
+
 1. How to deal with $http in loop:
-angular.forEach(items,function(item){
+`angular.forEach(items,function(item){
 $http({method:***,url:***}).
   success(function(data,status){
      //here use the item
@@ -8,7 +9,8 @@ $http({method:***,url:***}).
 error((function(data,status){
  
 });
-});
+});`
+
  
 2.Use ng-class to control the attribute
 Html:
@@ -56,4 +58,3 @@ myTest();
 
 Advantage:  From my perspective – as someone who’s recently moved over from the client/Product Owner role – the biggest advantage is that user stories don’t make you think about how something will be implemented; instead they focus on the who and the why. This lets clients/commissioners/Product Owners bring their expertise to bear on defining the who and the why, and lets designers and developers bring their expertise to bear on the how.
 In this way, user stories create a common ground where everyone involved can meet to have a conversation
-
