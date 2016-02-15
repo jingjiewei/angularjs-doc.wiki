@@ -65,6 +65,6 @@ In this way, user stories create a common ground where everyone involved can mee
 
 `<li ng-repeat="info in ::Profile.ChangeInfo">                   `
 
-    `<p> {[{::info.Message}]} </p>`
+    <p> {[{::info.Message}]} </p>
 
-`</li>`
+</li>`
