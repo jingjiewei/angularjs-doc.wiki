@@ -1,15 +1,21 @@
 Welcome to the angularjs-doc wiki!
 
-1. How to deal with $http in loop:
-`angular.forEach(items,function(item){
-$http({method:***,url:***}).
-  success(function(data,status){
+### 1. How to deal with $http in loop:
+`angular.forEach(items,function(item){`
+
+`$http({method:***,url:***}).`
+
+  `success(function(data,status){`
+
      //here use the item
-}).
-error((function(data,status){
+
+`}).`
+
+`error((function(data,status){`
  
-});
-});`
+`});`
+
+`});`
 
  
 2.Use ng-class to control the attribute
