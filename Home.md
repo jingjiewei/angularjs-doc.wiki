@@ -74,3 +74,5 @@ In this way, user stories create a common ground where everyone involved can mee
     <p> {[{::info.Message}]} </p>
 
 `</li>`
+### 6.js空值判断
+在 JavaScript 里，不为空 "" 的字符串、不为 0 的数字、不为 null 的对象、不为 undefined 的对象属性、布尔型 true，单独作为判断式里的一个表达式时 JavaScript 通通认定为真（true），反之则为假（false）。
