@@ -1,5 +1,5 @@
 ### 垂直居中
-`
+
 .element {
 
     width: 600px; height: 400px;
@@ -9,4 +9,3 @@
     margin: auto;    /* 有了这个就自动居中了 */
 
 }
-`
